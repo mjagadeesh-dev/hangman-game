@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(4, 191, 191, 0.512);
+}
+.container{
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: aliceblue;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    gap: 70px;
+    padding: 30px;
+}
+.hangman-container{
+    width: 500px;
+    min-height: 700px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 160px;
+}
+.hangman-container img{
+    width: 300px;
+    height: 300px;
+}
+.hangman-container h1{
+    font-size: 25px;
+    margin-top: 30px;
+    text-transform: uppercase;
+}
+.game{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 120px;
+}
+.game h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.word-display .letter{
+    width: 40px;
+    border-bottom: 3.5px solid black;
+    margin-bottom: 60px;
+    font-weight: 300;
+    font-size: 3rem;
+    text-transform: uppercase;
+    align-items: center;
+    padding-bottom: 10px;
+}
+.word-display{
+    display: flex;
+    gap: 13px;
+    list-style:none;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.game h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family:sans-serif;
+    text-align: center;
+    font-weight: 500;
+}
+.guess-text b{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgba(168, 46, 46, 0.9);
+}
+.keyboard{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-right: 20px;
+    margin-top: 40px;
+}
+.keyboard button{
+    width: 40px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgba(4, 191, 191, 0.512);
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.keyboard button:hover{
+    background-color: rgba(1, 174, 174, 0.834);
+}
+.keyboard button.correct{
+    background-color: #4CAF50;
+    color: white;
+}
+.keyboard button.wrong{
+    background-color: #f44336;
+    color: white;
+}
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}.over{
+    width: 450px;
+    height: 380px;
+    background-color: rgba(255, 255, 255, 0.94);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.over img{
+    width:160px;
+    height: 160px;
+}
+.over h1{
+    font-size: 30px;
+    margin-top: 20px;
+    color: rgba(168, 46, 46, 0.9);
+}
+.over p{
+    font-size: 18px;
+    margin-top: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}   
+.over button{
+    margin-top: 20px;
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgba(4, 191, 191, 0.512);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.over p b{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgba(0, 28, 209, 0.782);
+}
+@media (max-width: 1200px){
+    .container{
+        width: 95%;
+        flex-direction: column;
+        padding: 20px;
+        gap: 40px;
+    }
+    .hangman-container,
+    .game{
+        width: 100%;
+    }
+    .hangman-container{
+        min-height: auto;
+        padding-top: 20px;
+    }
+    .hangman-container img{
+        width: 80%;
+        max-width: 360px;
+        height: auto;
+    }
+    .hangman-container h1{
+        font-size: 22px;
+    }
+    .word-display .letter{
+        width: 30px;
+        font-size: 2rem;
+        margin-bottom: 40px;
+    }
+    .keyboard button{
+        width: 60px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 900px){
+    .container{
+        gap: 30px;
+    }
+    .hangman-container img{
+        width: 100%;
+        max-width: 320px;
+    }
+    .word-display{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .word-display .letter{
+        width: 28px;
+        font-size: 1.9rem;
+        margin-bottom: 30px;
+    }
+    .keyboard button{
+        width: 55px;
+        height: 42px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 650px){
+    body{
+        padding: 20px 0;
+    }
+    .container{
+        width: 100%;
+        gap: 20px;
+        padding: 15px;
+    }
+    .hangman-container{
+        padding-top: 10px;
+    }
+    .hangman-container img{
+        width: 100%;
+        max-width: 280px;
+    }
+    .word-display .letter{
+        width: 26px;
+        font-size: 1.6rem;
+        margin-bottom: 25px;
+    }
+    .keyboard button{
+        width: 48px;
+        height: 40px;
+        font-size: 14px;
+    }
+    .over{
+        width: 90%;
+        max-width: 360px;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hangmangame</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="modal">
+        <div class="over">
+            <img src="./images/lost.gif" alt="">
+            <h1>You Lost!</h1>
+            <p>Correct word: <b>hangman</b></p>
+            <button class="play-again">Play Again</button>
+        </div>
+    </div>
+    <div class="container">
+        <div class="hangman-container">
+            <img src="./images/hangman-1.svg" alt="">
+            <h1 style="font-family:Verdana, Geneva, Tahoma, sans-serif;">Hangman Game</h1>
+        </div>
+        <div class="game">
+            <ul class="word-display">
+                <li class="letter">a</li>
+                <li class="letter"></li>
+                <li class="letter"></li>
+                <li class="letter"></li>
+                <li class="letter"></li>
+                <li class="letter"></li>
+                <li class="letter"></li>
+            </ul>
+            <h3 class="hint-text">Hint:
+                <b>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias eum ducimus nesciunt adipisci.</b>
+            </h3>
+            <h3 class="guess-text">
+                Wrong Guesses: 
+                <b>0/6</b>
+            </h3>
+            <div class="keyboard">
+                
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
